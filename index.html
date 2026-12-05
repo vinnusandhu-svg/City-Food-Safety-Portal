@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>City Food Safety Portal</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header id="top">
+            <div class="header-content">
+                <div>
+                    <h1>City Food Safety Portal</h1>
+                    <p>Check local food hygiene ratings and report a food safety concern.</p>
+                </div>
+                <nav class="site-nav" aria-label="Main navigation">
+                    <a href="#top">Home</a>
+                    <a href="#businesses">Find a business</a>
+                    <a href="#report">Report a concern</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="intro" id="businesses">
+                <h2>Find a food business</h2>
+                <p>Search sample inspection ratings by restaurant name, locality, or cuisine.</p>
+            </section>
+
+            <section class="filters">
+                <input id="searchInput" type="text" placeholder="Search restaurant">
+                <select id="localityFilter">
+                    <option value="">All localities</option>
+                    <option value="Central Market">Central Market</option>
+                    <option value="Riverside">Riverside</option>
+                    <option value="Old Town">Old Town</option>
+                </select>
+                <select id="cuisineFilter">
+                    <option value="">All cuisines</option>
+                    <option value="Indian">Indian</option>
+                    <option value="Chinese">Chinese</option>
+                    <option value="Street Food">Street Food</option>
+                </select>
+            </section>
+
+            <section class="restaurant-list" id="restaurantList"></section>
+
+            <section class="complaint" id="report">
+                <h2>Report a food safety concern</h2>
+                <p style="margin-bottom: 14px;">Use this sample form to report foreign objects, spoiled food, or an
+                    unhygienic kitchen.</p>
+
+                <form id="complaintForm">
+                    <div class="form-grid">
+                        <input type="text" placeholder="Your name" required>
+                        <select id="restaurantName" required>
+                            <option value="">Choose restaurant or stall</option>
+                            <option>Lovely sweets</option>
+                            <option>Nand Juise</option>
+                            <option>Old Town Chaat Corner</option>
+                            <option>Spice Route Cafe</option>
+                        </select>
+                        <select required>
+                            <option value="">Choose complaint type</option>
+                            <option>Foreign object in food</option>
+                            <option>Spoiled food</option>
+                            <option>Unhygienic kitchen</option>
+                        </select>
+                        <select id="complaintLocality" required>
+                            <option value="">Choose locality</option>
+                            <option>Central Market</option>
+                            <option>Riverside</option>
+                            <option>Old Town</option>
+                        </select>
+                    </div>
+
+                    <textarea placeholder="Describe what happened" required></textarea>
+
+                    <div class="upload">
+                        <label for="photo">Photo (optional): </label>
+                        <input id="photo" type="file" accept="image/*">
+                    </div>
+
+                    <button type="submit">Submit complaint</button>
+                    <button type="reset">Reset form</button>
+                    <p id="message"></p>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            Ratings and complaint submissions are sample data only. 😇😇😇
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
